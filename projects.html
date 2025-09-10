@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Each One, Teach One - Raspberry Pi Projects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html">Home</a>
+        <a href="versions.html">Versions</a>
+        <a href="model3Aplus.html">Model 3 A+</a>
+        <a href="projects.html">Project Ideas</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+      <div class="nav-right logo">
+        <span>Oregon MESA</span>
+      </div>
+    </div>
+  </nav>
+
+  <h1 class="project-title">Each One, Teach One Projects</h1>
+  <p class="project-subtitle">Fun Raspberry Pi projects you can build and teach your friends!</p>
+
+  <div class="project-container">
+
+    <!-- Project 1 -->
+    <div class="project-card project-color-1">
+      <h2>🕵️‍♂️ “Detective Pi” — Motion Sensor Alert Light</h2>
+      <p><strong>What You’ll Build:</strong> A sneaky system that lights up an LED when someone walks by.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, PIR motion sensor, LED, jumper wires.</p>
+      <p><strong>Why It’s Cool:</strong> Want to catch your siblings sneaking into your room? Or remind people to wash hands? This project does both!</p>
+      <p><strong>Why Share It:</strong> It's quick to build — teach your classmates and make school doorways smarter!</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+if motion_detected():
+    turn_on_led()
+else:
+    turn_off_led()
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card project-color-2">
+      <h2>🎵 “Music Buddy” — Clap to Play</h2>
+      <p><strong>What You’ll Build:</strong> A sound-reactive system that plays music when you clap.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, sound sensor, small speaker, USB power.</p>
+      <p><strong>Why It’s Cool:</strong> Play a welcome tune when someone enters your room or classroom — no buttons needed!</p>
+      <p><strong>Why Share It:</strong> Kids love music. Teach your friend and make entrance songs a thing!</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+if clap_detected():
+    play_music("theme.mp3")
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card project-color-3">
+      <h2>🌡️ “Pi Weather Reporter” — Temperature & Humidity Display</h2>
+      <p><strong>What You’ll Build:</strong> A mini weather station that shows temperature and humidity on a display.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, DHT11 sensor, OLED display (or monitor), wires.</p>
+      <p><strong>Why It’s Cool:</strong> Ever wondered how hot your classroom is? Now you can track it in real time!</p>
+      <p><strong>Why Share It:</strong> Teach others to check indoor weather — great for science projects!</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+temp = read_temperature()
+humidity = read_humidity()
+display(temp + "°C", humidity + "%")
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card project-color-4">
+      <h2>🚪 “Secret Knock Door” — Unlock with Rhythm</h2>
+      <p><strong>What You’ll Build:</strong> A system that unlocks (or lights up) only when a secret knock pattern is heard.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, piezo sensor, buzzer or LED, tape.</p>
+      <p><strong>Why It’s Cool:</strong> Like a spy movie! Your Pi listens for your special knock.</p>
+      <p><strong>Why Share It:</strong> Friends can make their own knock code — secret club, anyone?</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+pattern = listen_for_knocks()
+if pattern == secret_code:
+    unlock_door()
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card project-color-5">
+      <h2>💧 “Thirsty Plant Pi” — Soil Moisture Alert</h2>
+      <p><strong>What You’ll Build:</strong> A smart sensor that tells you when your plant needs water.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, soil moisture sensor, LED or buzzer, wires.</p>
+      <p><strong>Why It’s Cool:</strong> You’ll never forget to water your plant again — and your plant will love you!</p>
+      <p><strong>Why Share It:</strong> Teach friends to protect their plant buddies. Great for classroom gardens!</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+if moisture_level() < 30:
+    alert("Water me!")
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="project-card project-color-6">
+      <h2>🖱️ “Button DJ” — Play Sound on Click</h2>
+      <p><strong>What You’ll Build:</strong> A simple system where pressing a button plays a sound or says something fun.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, push button, speaker or buzzer, jumper wires.</p>
+      <p><strong>Why It’s Cool:</strong> Make announcements, play funny sounds, or start games with a click.</p>
+      <p><strong>Why Share It:</strong> Easy to build and customize. Teach it and remix the sounds!</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+if button_pressed():
+    play_sound("hello.wav")
+      </div>
+    </div>
+
+    <!-- Project 7 -->
+    <div class="project-card project-color-7">
+      <h2>🎲 “Random Fact Pi” — Learn Something New!</h2>
+      <p><strong>What You’ll Build:</strong> A button that gives you a new random fun fact every time you press it.</p>
+      <p><strong>What You’ll Need:</strong> Raspberry Pi, button, display or monitor, USB power.</p>
+      <p><strong>Why It’s Cool:</strong> Discover fun facts with friends — like a mini trivia machine!</p>
+      <p><strong>Why Share It:</strong> Add your own facts and share your knowledge with others.</p>
+      <p class="code-label">🔧 Starter Code:</p>
+      <div class="code-block">
+if button_pressed():
+    show(random_fact())
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
